@@ -1,0 +1,202 @@
+# Inventario de canales
+# Repositorio: ottlat/mov.cl
+# Fuente: epg.xml publicado en la rama gh-pages
+# Total de canales: 197
+# tvg-id | tvg-name
+movistar.cl.telecanal | TELECANAL_
+movistar.cl.redtelevision | RED TELEVISION
+movistar.cl.tv | TV+
+movistar.cl.tvn | TVN
+movistar.cl.megamegahd | MEGA / MEGA HD
+movistar.cl.chv | CHV
+movistar.cl.canal13spa | CANAL 13 SPA
+movistar.cl.zonalatina | ZONA LATINA
+movistar.cl.viax | VIA X
+movistar.cl.13rec | 13_Rec
+movistar.cl.ntv | NTV
+movistar.cl.cartoonnetwork | CARTOON NETWORK
+movistar.cl.nickelodeon | NICKELODEON
+movistar.cl.discoverykids | DISCOVERY KIDS
+movistar.cl.disneychannelregional | DISNEY CHANNEL REGIONAL
+movistar.cl.babytv | BABY_TV
+movistar.cl.payasoplimplim | PAYASO PLIM PLIM
+movistar.cl.animalplanet | ANIMAL PLANET
+movistar.cl.discoverychannelvenezuela | DISCOVERY CHANNEL VENEZUELA
+movistar.cl.natgeo | NAT GEO
+movistar.cl.history2 | HISTORY 2
+movistar.cl.historychannel | HISTORY CHANNEL
+movistar.cl.homehealthregional | HOME & HEALTH REGIONAL
+movistar.cl.lovenature | Love Nature
+movistar.cl.kanalddrama | Kanal D Drama
+movistar.cl.idinvestigationdiscovery | ID - INVESTIGATION DISCOVERY
+movistar.cl.eentertainmentregional | E! ENTERTAINMENT REGIONAL
+movistar.cl.mtvvenezuela | MTV VENEZUELA
+movistar.cl.24horastvn | 24 HORAS TVN
+movistar.cl.cnnchile | CNN CHILE
+movistar.cl.senado | SENADO_
+movistar.cl.diputados | DIPUTADOS_
+movistar.cl.ewtn | EWTN_
+movistar.cl.cristovision | CRISTOVISION_
+movistar.cl.telesur | TELESUR_
+movistar.cl.espn6 | ESPN 6
+movistar.cl.espninternacional | ESPN INTERNACIONAL
+movistar.cl.espn2 | ESPN 2
+movistar.cl.espnpremium | ESPN Premium
+movistar.cl.tntsportspremium | TNT Sports Premium
+movistar.cl.espn7 | ESPN 7
+movistar.cl.espn3 | ESPN 3
+movistar.cl.warnerchannelregional | WARNER CHANNEL REGIONAL
+movistar.cl.starchannel | STAR CHANNEL
+movistar.cl.sonyregional | SONY REGIONAL
+movistar.cl.axnregional | AXN REGIONAL
+movistar.cl.ae | A&E
+movistar.cl.comedycentralsd | Comedy Central SD
+movistar.cl.universaliptv | UNIVERSAL IPTV
+movistar.cl.adultswim | Adult Swim
+movistar.cl.tntregional | TNT REGIONAL
+movistar.cl.tntseries | TNT SERIES
+movistar.cl.studiouniversal | STUDIO UNIVERSAL
+movistar.cl.tcm | TCM_
+movistar.cl.spaceregional | SPACE REGIONAL
+movistar.cl.clover | Clover
+movistar.cl.fxchile | FX CHILE
+movistar.cl.cinecanal | CINECANAL
+movistar.cl.cinemaxsur | CINEMAX SUR
+movistar.cl.hbofamilyeste | HBO FAMILY ESTE
+movistar.cl.hboxtreme | HBO XTREME
+movistar.cl.hbopluseste | HBO PLUS ESTE
+movistar.cl.hbo2 | HBO 2
+movistar.cl.hbosignature | HBO SIGNATURE
+movistar.cl.hbomundi | HBO MUNDI
+movistar.cl.tooncast | TOONCAST_
+movistar.cl.nuestratele | NUESTRA_TELE
+movistar.cl.eltrece | EL_TRECE
+movistar.cl.enlace | ENLACE_
+movistar.cl.tntnovelas | TNT Novelas
+movistar.cl.venus | VENUS
+movistar.cl.sextreme | SEXTREME
+movistar.cl.playboyhd | PLAYBOY HD
+movistar.cl.zonalatinahd | ZONA LATINA HD
+movistar.cl.viaxhd | VIA X HD
+movistar.cl.telecanal-lch564 | TELECANAL
+movistar.cl.redtelevisionhd | RED TELEVISION HD
+movistar.cl.tvhd | TV+ HD
+movistar.cl.tvn-lch1227 | TVN
+movistar.cl.megahd | Mega HD
+movistar.cl.mega2 | Mega 2
+movistar.cl.chv-lch629 | CHV
+movistar.cl.canal13spa-lch603 | CANAL 13 SPA
+movistar.cl.13rec-lch767 | 13 Rec
+movistar.cl.t13envivo | T13 En Vivo
+movistar.cl.24horashd | 24 Horas HD
+movistar.cl.cnnchilehd | CNN CHILE HD
+movistar.cl.chvnoticias | CHV Noticias
+movistar.cl.cnnesphd | CNN Esp HD
+movistar.cl.cnninthd | CNN Int HD
+movistar.cl.bbcworldnewshd | BBC WORLD NEWS HD
+movistar.cl.meganoticias | Meganoticias
+movistar.cl.biobiotv | Bio Bio TV
+movistar.cl.tvsenado | TV SENADO
+movistar.cl.tvdiputados | TV DIPUTADOS
+movistar.cl.france24 | France 24
+movistar.cl.telefehd | TELEFE HD
+movistar.cl.eltrece-lch599 | EL TRECE
+movistar.cl.telesur-lch860 | TELESUR
+movistar.cl.nuestratele-lch528 | NUESTRA TELE
+movistar.cl.tvehd | TVE HD
+movistar.cl.antena3hd | ANTENA3 HD
+movistar.cl.raitvhd | RAI TV HD
+movistar.cl.deutschewellhd | DEUTSCHE WELL HD
+movistar.cl.eurochannelhd | EUROCHANNEL HD
+movistar.cl.ucl | UCL
+movistar.cl.ntvhd | NTV HD
+movistar.cl.babytv-lch864 | BABY TV
+movistar.cl.disneyjuniorhd | DISNEY JUNIOR HD
+movistar.cl.payasoplimplimhd | PAYASO PLIM PLIM HD
+movistar.cl.discoverykidshd | DISCOVERY KIDS HD
+movistar.cl.cartoonito | CARTOONITO
+movistar.cl.nickjrhd | Nick Jr HD
+movistar.cl.disneychannelhd | DISNEY CHANNEL HD
+movistar.cl.tooncast-lch595 | TOONCAST
+movistar.cl.clan | Clan
+movistar.cl.etctvhd | ETC TV HD
+movistar.cl.cartoonnetworkhd | CARTOON NETWORK HD
+movistar.cl.nickhd | NICK HD
+movistar.cl.docu | Docu
+movistar.cl.artv | ARTV
+movistar.cl.natgeohd | NAT GEO HD
+movistar.cl.discoveryhd | DISCOVERY HD
+movistar.cl.discoveryhdtheater | DISCOVERY HD THEATER
+movistar.cl.discoveryworldhd | DISCOVERY WORLD HD
+movistar.cl.discsciencehd | DISC. SCIENCE HD
+movistar.cl.lovenaturehd | LOVE NATURE HD
+movistar.cl.animalplanethd | Animal Planet HD
+movistar.cl.historychannelhd | HISTORY CHANNEL HD
+movistar.cl.history2hd | HISTORY 2 HD
+movistar.cl.discoveryturbo | DISCOVERY TURBO
+movistar.cl.megatiempo | Mega Tiempo
+movistar.cl.13chd | 13 C HD
+movistar.cl.homehealthhd | HOME & HEALTH HD
+movistar.cl.foodnetworkhd | Food Network HD
+movistar.cl.discoveryhomegarden | DISCOVERY HOME & GARDEN
+movistar.cl.eentertainmenthd | E! ENTERTAINMENT HD
+movistar.cl.holatvhd | ¡HOLA! TV HD
+movistar.cl.tlchd | TLC HD
+movistar.cl.telemundohd | TELEMUNDO HD
+movistar.cl.adultswimhd | Adult Swim HD
+movistar.cl.megaficcion | Mega Ficción
+movistar.cl.idhdinvestigationdiscoveryhd | ID HD - INVESTIGATION DISCOVERY HD
+movistar.cl.kanalddramahd | KANAL D DRAMA HD
+movistar.cl.warnerchannelhd | WARNER CHANNEL HD
+movistar.cl.starchannelhd | STAR CHANNEL HD
+movistar.cl.sonyhd | SONY HD
+movistar.cl.axnhd | AXN HD
+movistar.cl.aehd | A&E HD
+movistar.cl.comedycentralsur | COMEDY CENTRAL SUR
+movistar.cl.universalchannelhd | UNIVERSAL CHANNEL HD
+movistar.cl.lifetimehd | LIFETIME HD
+movistar.cl.usanetwork | USA Network
+movistar.cl.tnthd | TNT HD
+movistar.cl.tntserieshd | TNT SERIES HD
+movistar.cl.studiouniversalhd | STUDIO UNIVERSAL HD
+movistar.cl.tcm-lch512 | TCM
+movistar.cl.spacehd | SPACE HD
+movistar.cl.startve | Star TVE
+movistar.cl.cloverhd | CLOVER HD
+movistar.cl.fxhd | FX HD
+movistar.cl.cinecanalhd | CINECANAL HD
+movistar.cl.cinemaxhd | CINEMAX HD
+movistar.cl.hbo | HBO
+movistar.cl.tntnovelashd | TNT Novelas HD
+movistar.cl.atresserieshd | ATRES SERIES HD
+movistar.cl.dhehd | DHE HD
+movistar.cl.hbo2hd | HBO 2 HD
+movistar.cl.hbofamilyhd | HBO FAMILY HD
+movistar.cl.hbopop | HBO POP
+movistar.cl.hboxtremehd | HBO XTREME HD
+movistar.cl.hbopluseste-lch6612 | HBO_PLUS_ESTE
+movistar.cl.hbosignature-lch6613 | HBO_SIGNATURE
+movistar.cl.hbomundi-lch6611 | HBO_MUNDI
+movistar.cl.tntsports | TNT Sports
+movistar.cl.tntsportspremiumhd | TNT Sports Premium HD
+movistar.cl.espnhd | ESPN HD
+movistar.cl.espn2hd | ESPN 2 HD
+movistar.cl.espn3-lch642 | ESPN 3
+movistar.cl.espn4 | ESPN 4
+movistar.cl.netflix | NETFLIX
+movistar.cl.espn5 | ESPN 5
+movistar.cl.espnpremiumhd | ESPN Premium HD
+movistar.cl.espn6hd | ESPN 6 HD
+movistar.cl.espn7hd | ESPN 7 HD
+movistar.cl.golfchannelhd | GOLF CHANNEL HD
+movistar.cl.tcsportshd | T&C SPORTS HD
+movistar.cl.teletrakhd | Teletrak HD
+movistar.cl.viaxesports | Via X Esports
+movistar.cl.mtv | MTV
+movistar.cl.tracelatina | Trace Latina
+movistar.cl.htvhd | HTV HD
+movistar.cl.cristovision-lch4120 | CRISTOVISION
+movistar.cl.enlacetbn | ENLACE TBN
+movistar.cl.ewtn-lch490 | EWTN
+movistar.cl.testc01 | TESTC01
+movistar.cl.testc02 | TESTC02
