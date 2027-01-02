@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2027-01-02T16:17:38.885Z",
+  "window": {
+    "start": "2027-01-02T14:17:17.000Z",
+    "end": "2027-01-05T16:17:17.000Z"
+  },
+  "countries": [
+    {
+      "code": "cl",
+      "name": "Chile",
+      "channels": 197,
+      "programmes": 19955,
+      "status": "actualizado"
+    }
+  ],
+  "totalChannels": 197,
+  "totalProgrammes": 19955,
+  "duplicatesRemoved": 0,
+  "overlappingProgrammes": 0
+}
